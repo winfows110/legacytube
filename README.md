@@ -3,7 +3,7 @@
 
 LegacyTubeは、Android 5.0 (Lollipop) 世代のデバイス（特に Xperia Z2 Tablet / Xperia Z4 Tablet等）で、YouTubeおよびそのライブアーカイブを快適に視聴するために開発されたカスタムプレイヤーです。
 
-> **🚀 [配布サイトでAPKをダウンロードする](https://winfows110.github.io/LegacyTube/)** > 
+> **🚀 [配布サイトでAPKをダウンロードする](https://winfows110.github.io/legacytube/)** > 
 ※最新の v1.4.0 および過去のアーカイブ（v1.0〜v1.2）はこちらから入手可能です。
 
 ---
